@@ -83,12 +83,22 @@ h1 {
   gap:11px;
 }
 .item {
-  min-height:91px; padding:15px 13px;
-  display:flex; flex-direction:column; justify-content:space-between;
-  border:1px solid var(--line); border-radius:15px;
-  background:#fff; color:var(--text);
-  text-decoration:none;
-  transition:background .15s;
+  min-height: 96px;
+  padding: 16px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid #e9ebef;
+  border-radius: 16px;
+  background: #fff;
+  color: var(--text);
+  text-decoration: none;
+  transition: background .15s, border-color .15s;
+  -webkit-tap-highlight-color: transparent;
+}
+.item:active {
+  background: #f5f6f8;
+  border-color: #dfe2e8;
 }
 .item:active { background:#f1f5fb; }
 .item .symbol { color:var(--blue); font-size:20px; }

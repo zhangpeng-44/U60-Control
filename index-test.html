@@ -181,23 +181,26 @@ h1 {
 }
 
 .item {
-  min-height: 104px;
-  padding: 17px 15px;
+  min-height: 108px;
+  padding: 18px 16px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  border: 1px solid #e8edf3;
-  border-radius: 18px;
-  background: #f9fafc;
+  border: 1px solid #e1e7ef;
+  border-radius: 19px;
+  background: linear-gradient(145deg, #ffffff 0%, #f6f8fb 100%);
   color: var(--text);
   text-decoration: none;
-  transition: background .15s, border-color .15s;
+  box-shadow: 0 3px 10px rgba(31, 55, 85, 0.05);
+  transition: transform .15s, box-shadow .15s, border-color .15s;
   -webkit-tap-highlight-color: transparent;
 }
 
 .item:active {
-  background: #eef3fa;
-  border-color: #d6e0ed;
+  transform: scale(0.98);
+  background: #edf3fa;
+  border-color: #cbd8e8;
+  box-shadow: 0 1px 4px rgba(31, 55, 85, 0.06);
 }
 
 .item .symbol {

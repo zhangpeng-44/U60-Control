@@ -138,18 +138,20 @@ h1 {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 18px;
-  margin-bottom: 24px;
+  padding: 20px;
+  margin-bottom: 26px;
   color: #fff;
-  background: var(--blue);
-  border-radius: 16px;
+  background: linear-gradient(135deg, #2684ff 0%, #1268df 100%);
+  border-radius: 18px;
   text-decoration: none;
+  box-shadow: 0 6px 16px rgba(22, 119, 255, 0.22);
   -webkit-tap-highlight-color: transparent;
-  transition: background .15s;
+  transition: transform .15s, box-shadow .15s;
 }
 
 .primary:active {
-  background: #1268df;
+  transform: scale(0.985);
+  box-shadow: 0 3px 8px rgba(22, 119, 255, 0.18);
 }
 
 .primary strong {

@@ -280,6 +280,76 @@ header{
   <a class="action" href="http://192.168.0.1/index.html#home" >设备首页<small>电量 · 信号 · 概览</small></a>
   <a class="action" href="http://192.168.0.1/index.html#network_info">设备信息<small>设备与网络信息</small></a>
  </div>
+</section><style>
+.device-panel{margin:18px 0}
+.device-panel-title{font-size:15px;font-weight:700;margin:0 2px 12px}
+.device-panel-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.device-card{background:linear-gradient(145deg,#172b43,#101e30);border:1px solid #29415c;border-radius:15px;padding:14px;min-height:94px}
+.device-card .name{font-size:11px;color:#9db0c8}
+.device-card .value{font-size:19px;font-weight:700;margin-top:9px;color:#edf4ff}
+.device-card .note{font-size:10px;color:#718ba8;margin-top:5px}
+.device-card.wide{grid-column:1/-1}
+</style>
+
+<section class="device-panel">
+  <div class="device-panel-title">设备实时状态</div>
+  <div class="device-panel-grid">
+
+    <div class="device-card">
+      <div class="name">电池电量</div>
+      <div class="value" id="battery">待接入</div>
+      <div class="note" id="charging">充电状态待接入</div>
+    </div>
+
+    <div class="device-card">
+      <div class="name">移动网络</div>
+      <div class="value" id="network">待接入</div>
+      <div class="note">网络制式</div>
+    </div>
+
+    <div class="device-card">
+      <div class="name">信号强度</div>
+      <div class="value" id="signal">待接入</div>
+      <div class="note">信号状态</div>
+    </div>
+
+    <div class="device-card">
+      <div class="name">运营商</div>
+      <div class="value" id="operator">待接入</div>
+      <div class="note">SIM 网络信息</div>
+    </div>
+
+    <div class="device-card">
+      <div class="name">2.4GHz Wi-Fi</div>
+      <div class="value" id="wifi24">待接入</div>
+      <div class="note">无线网络名称</div>
+    </div>
+
+    <div class="device-card">
+      <div class="name">5GHz Wi-Fi</div>
+      <div class="value" id="wifi5">待接入</div>
+      <div class="note">无线网络名称</div>
+    </div>
+
+    <div class="device-card">
+      <div class="name">在线设备</div>
+      <div class="value" id="devices">待接入</div>
+      <div class="note">当前连接数量</div>
+    </div>
+
+    <div class="device-card">
+      <div class="name">本月流量</div>
+      <div class="value" id="traffic">待接入</div>
+      <div class="note">累计使用情况</div>
+    </div>
+
+    <div class="device-card wide">
+      <div class="name">实时网络速度</div>
+      <div class="value" id="speed">待接入</div>
+      <div class="note">上传与下载速度接口尚待确认</div>
+    </div>
+
+  </div>
 </section>
 <div class="section">网络与连接</div>
 <div class="grid">

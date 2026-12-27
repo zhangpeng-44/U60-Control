@@ -307,6 +307,60 @@ header{
   background:#f1f7ff;
   box-shadow:0 2px 7px rgba(35,75,120,.06);
 }
+/* ===== U60 Apple Style Icons ===== */
+
+.tile{
+  position:relative;
+  padding:17px 15px;
+  border-radius:19px;
+  min-height:112px;
+  background:linear-gradient(145deg,#fff,#fbfdff);
+  border:1px solid #e1eaf5;
+  box-shadow:0 5px 16px rgba(38,91,150,.055);
+}
+
+.tile .ico{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:48px;
+  height:48px;
+  margin-bottom:12px;
+  border-radius:15px;
+  background:linear-gradient(145deg,#edf6ff,#e1efff);
+  color:#1677e8;
+}
+
+.tile .ico svg{
+  width:26px;
+  height:26px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.9;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+.tile:after{
+  content:"›";
+  position:absolute;
+  right:15px;
+  top:50%;
+  transform:translateY(-50%);
+  color:#8298b4;
+  font-size:25px;
+  font-weight:400;
+}
+
+.tile strong{
+  font-size:14px;
+  font-weight:750;
+}
+
+.tile span{
+  font-size:11px;
+}
+
 
 </style>
 
